@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Databases
+*.db
+*.sqlite
+
+# Large Raw Datasets (protect bandwidth and privacy)
+data/raw/
+data/processed/
+
+# Streamlit config and secrets
+.streamlit/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
